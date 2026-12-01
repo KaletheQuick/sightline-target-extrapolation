@@ -1,0 +1,35 @@
+# Generated training data
+renders/
+viz/
+blend_images/
+blend_images_*/
+training_*.log
+
+# Model checkpoints (large; keep them out of git)
+*.ai
+
+# Local-only scene backups and experiments
+data_gen_scene-old.blend
+data_gen_scene.new*.blend
+*.blend1
+render_training_data-old.py
+
+# Large third-party asset packs and source art
+Pine Forest/
+Pine Forest.zip
+a-forest-3-with-a-road-at-night-for-game/
+a-forest-3-with-a-road-at-night-for-game.zip
+WW2 Panzergrenadier.blend
+*.zip
+DarwinDemonPaperNotes.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
